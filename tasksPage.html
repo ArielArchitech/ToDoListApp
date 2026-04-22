@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./image/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <title>ToDo List - All Tasks</title>
+</head>
+
+<body>
+    <!-- <hr id="chk">
+    <hr id="check"> -->
+    <div class="containerMain">
+        <!--<> HEADER -->
+        <header class="headerSection">
+            <div class="icon-circle">
+                <a href="optionsIndex.html"><img src="./image/appIcon.svg" alt="App Icon"></a>
+            </div>
+            <div class="welcome-text inter">
+                <p><span id="nameOfUser"></span>,</p>
+                <p class="sub-text inter hint-text">
+                    Work towards completing these tasks efficiently and take breaks.
+                </p>
+            </div>
+        </header>
+        <!--<> MAIN -->
+        <main class="tasksReview taskData">
+            <div class="menuBoxTasks mainFrameBox">
+                <div class="scrollBarContainer">
+                    <!-- <button class="btnGeneric inter taskItemBtn">TASK 1</button>
+                    <button class="btnGeneric inter taskItemBtn">TASK 2</button>
+                    <button class="btnGeneric inter taskItemBtn">TASK 3</button>
+                    <button class="btnGeneric inter taskItemBtn">TASK 4</button>
+                    <button class="btnGeneric inter taskItemBtn">GOAL 1</button> -->
+                </div>
+            </div>
+        </main>
+        <!--<> FOOTER -->
+        <footer>
+            <p class="rights inter"> &copy; all rights reserved to
+                <b>arielarchitech.com by
+                    Ariel Feldman</b>
+            </p>
+        </footer>
+        <div id="taskModal" class="modalOverlay hidden">
+            <div class="modalCard">
+                <h2 id="modalTitle" class="inter modalHead"></h2>
+                <div id="modalBody" class="bodyOfModal"></div>
+                <div id="modalActions" class="modalAxn"></div>
+            </div>
+        </div>
+    </div>
+    <!--<> SCRIPT  -->
+    <script src="app.js"></script>
+</body>
+
+</html>

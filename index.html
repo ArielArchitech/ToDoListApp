@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./image/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>ToDo List Application</title>
+</head>
+
+<body>
+    <!-- <hr id="chk">
+    <hr id="check"> -->
+    <div class="containerMain">
+
+        <!--<> HEADER -->
+        <header class="coverHeader">
+            <div class="img">
+                <img src="./image/appIcon.svg" alt="App Icon">
+            </div>
+            <div class="txt">
+                <p class="inter">Get better one Task at a Time</p>
+            </div>
+        </header>
+        <!--<> MAIN -->
+        <main class="mainForm">
+            <form id="userInfoForm" action="optionsIndex.html">
+                <input type="email" id="userEmail" name="eMail" placeholder="Enter your Email" required>
+                <input type="password" class="hidden" id="userPass" name="password" placeholder="Enter Password"><span
+                    id="passwordError" class="errorText"></span>
+                <input type="text" class="hidden" id="userName" name="name" placeholder="Enter your Name">
+                <input type="submit" id="submitBtn" class="btnStart inter lineHeight" value="Let's Start">
+            </form>
+        </main>
+        <!--<> FOOTER -->
+        <footer>
+            <p class="rights inter"> &copy; all rights reserved to
+                <b>arielarchitech.com by Ariel Feldman</b>
+            </p>
+        </footer>
+    </div>
+
+    <!--<> SCRIPT  -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>

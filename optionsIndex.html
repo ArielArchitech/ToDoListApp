@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./image/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <title>ToDo List - User Options</title>
+</head>
+
+<body>
+    <!-- <hr id="chk">
+    <hr id="check"> -->
+    <div class="containerMain" style="gap: 25px;">
+        <!--<> HEADER -->
+        <header class="headerSection">
+            <div class="icon-circle">
+                <a href="index.html"><img src="./image/appIcon.svg" alt="App Icon"></a>
+            </div>
+            <div class="welcome-text inter">
+                <p>Hi, <span id="nameOfUser"></span></p>
+                <p class="sub-text inter">Hope you energized to complete your assigned tasks today!</p>
+            </div>
+        </header>
+        <!--<> MAIN -->
+        <main class="userOptions">
+            <div class="btnProgress">
+                <button id="btnProgress" class="btnLarge inter btnGeneric"><a href="completedTasksPage.html">MY
+                        PROGRESS</a></button>
+            </div>
+            <div class="menuBox mainFrameBox">
+                <button class="menuBtn inter btnGeneric"><a href="addTask.html">ADD NEW TASK</a></button>
+                <button class="menuBtn inter btnGeneric disabledBtn" disabled><a href="goalPage.html"
+                        class="disabledLink">ADD LONG TERM
+                        GOALS</a></button>
+                <button class="menuBtn inter btnGeneric disabledBtn" disabled><a href="recurrentTasks.html"
+                        class="disabledLink">RECURRING
+                        TASKS</a></button>
+                <button class="menuBtn inter btnGeneric"><a href="tasksPage.html">VIEW ALL TASKS & GOALS</a></button>
+            </div>
+        </main>
+        <!--<> FOOTER -->
+        <footer>
+            <p class="rights inter"> &copy; all rights reserved to
+                <b>arielarchitech.com by
+                    Ariel Feldman</b>
+            </p>
+        </footer>
+    </div>
+
+    <!--<> SCRIPT  -->
+    <script src="app.js"></script>
+</body>
+
+</html>
